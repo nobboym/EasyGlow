@@ -1,0 +1,35 @@
+plugins {
+    id 'java'
+}
+
+group = 'EasyGlow'
+version = '1.2.1'
+
+java {
+    toolchain.languageVersion.set(JavaLanguageVersion.of(21))
+}
+
+repositories {
+    mavenCentral()
+    maven { url = 'https://repo.papermc.io/repository/maven-public/' }
+}
+
+def paper = file(findProperty('paperServer') ?: '../../../Paper-1.21.11')
+
+dependencies {
+    if (file("$paper/libraries/io/papermc/paper/paper-api").isDirectory()) {
+        compileOnly fileTree(dir: "$paper/libraries", include: '**/*.jar')
+    } else {
+        compileOnly 'io.papermc.paper:paper-api:1.21.11-R0.1-SNAPSHOT'
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.compilerArgs.add('-proc:none')
+}
+
+jar {
+    archiveBaseName.set('EasyGlow')
+    archiveVersion.set(project.version)
+}

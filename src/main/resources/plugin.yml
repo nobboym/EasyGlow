@@ -1,0 +1,14 @@
+name: EasyGlow
+version: '1.2.1'
+main: EasyGlowPlugin
+author: nob_boy
+api-version: '1.21'
+commands:
+  easyglow:
+    description: Give yourself one glowing item
+    usage: /easyglow <item>
+    permission: easyglow.give
+permissions:
+  easyglow.give:
+    description: Create items with an enchantment glint
+    default: op
