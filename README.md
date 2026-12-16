@@ -1,6 +1,6 @@
 # EasyGlow
 
-**Paper** ? Java 21 ? v1.2.1 ? [nob_boy](https://github.com/nobboym)
+**Paper** · Java 21 · v1.2.1 · [nob_boy](https://github.com/nobboym)
 
 Give an item the enchantment glint without adding an enchantment. Use this when you want a cosmetic reward, such as a shining diamond, without changing how the item works.
 
