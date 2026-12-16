@@ -5,10 +5,15 @@ author: nob_boy
 api-version: '1.21'
 commands:
   easyglow:
-    description: Give yourself one glowing item
-    usage: /easyglow <item>
+    description: Create a glowing item for yourself or another player
+    usage: /easyglow <item> or /easyglow give <player> <item>
     permission: easyglow.give
 permissions:
   easyglow.give:
     description: Create items with an enchantment glint
     default: op
+  easyglow.give.others:
+    description: Give glowing items to other online players
+    default: op
+    children:
+      easyglow.give: true

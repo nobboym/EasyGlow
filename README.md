@@ -1,20 +1,16 @@
 # EasyGlow
 
-**Paper** · Java 21 · v1.2.1 · [nob_boy](https://github.com/nobboym)
+**Minecraft Paper plugin** · Java 21 · v1.2.1 · [nob_boy](https://github.com/nobboym)
 
-Give an item the enchantment glint without adding an enchantment. Use this when you want a cosmetic reward, such as a shining diamond, without changing how the item works.
+[Download the latest JAR](https://github.com/nobboym/EasyGlow/releases/latest) · [Commands, permissions and API](REFERENCE.md) · [All plugins](https://github.com/nobboym)
+
+**Cosmetic enchantment glint on items.** Give an item the enchantment glint without adding an enchantment. Use this when you want a cosmetic reward, such as a shining diamond, without changing how the item works.
 
 ## Using EasyGlow
 
 `/easyglow diamond` gives you one glowing diamond. You can also use a namespaced item ID such as `minecraft:emerald`.
 
-Grant `easyglow.give` to players who should be able to create items. It defaults to operators. If the inventory is full, the command leaves it unchanged.
-
-## Configuration
-
-No configuration file is required.
-
-See the [command and permission definitions](src/main/resources/plugin.yml) for the full list of registered commands and defaults.
+Grant `easyglow.give` to players who should be able to create items. It defaults to operators. Staff with `easyglow.give.others` can use `/easyglow give <player> <item>`. If the inventory is full, the command leaves it unchanged.
 
 ## Build and install
 
